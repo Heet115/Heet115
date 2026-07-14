@@ -194,6 +194,4 @@ Full-Stack Developer specializing in building scalable web applications with **N
 
 **[heetviradiya.codes](https://heetviradiya.codes)** &nbsp;·&nbsp; [GitHub @Heet115](https://github.com/Heet115) &nbsp;·&nbsp; [hpviradiya05@gmail.com](mailto:hpviradiya05@gmail.com)
 
-*Built with Next.js 15 · Deployed on Vercel*
-
 </div>
