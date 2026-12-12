@@ -4,7 +4,7 @@
 
 ### Full-Stack Developer
 
-**Ahmedabad, India** &nbsp;·&nbsp; [heetviradiya.codes](https://heetviradiya.codes) &nbsp;·&nbsp; [GitHub](https://github.com/Heet115) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/heet-viradiya) &nbsp;·&nbsp; [hpviradiya05@gmail.com](mailto:hpviradiya05@gmail.com) &nbsp;·&nbsp; +91 6355410801
+**Ahmedabad, India** &nbsp;·&nbsp; [heet-viradiya.vercel.app](https://heet-viradiya.vercel.app) &nbsp;·&nbsp; [GitHub](https://github.com/Heet115) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/heet-viradiya) &nbsp;·&nbsp; [hpviradiya05@gmail.com](mailto:hpviradiya05@gmail.com) &nbsp;·&nbsp; +91 6355410801
 
 </div>
 
@@ -167,6 +167,6 @@ Full-Stack Developer building production web applications with **Next.js, React,
 
 <div align="center">
 
-**[heetviradiya.codes](https://heetviradiya.codes)** &nbsp;·&nbsp; [GitHub @Heet115](https://github.com/Heet115) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/heet-viradiya) &nbsp;·&nbsp; [hpviradiya05@gmail.com](mailto:hpviradiya05@gmail.com)
+**[heet-viradiya.vercel.app](https://heet-viradiya.vercel.app)** &nbsp;·&nbsp; [GitHub @Heet115](https://github.com/Heet115) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/heet-viradiya) &nbsp;·&nbsp; [hpviradiya05@gmail.com](mailto:hpviradiya05@gmail.com)
 
 </div>
