@@ -4,7 +4,7 @@
 
 ### Full-Stack Developer
 
-**Ahmedabad, India** &nbsp;·&nbsp; [heet-viradiya.vercel.app](https://heet-viradiya.vercel.app) &nbsp;·&nbsp; [GitHub](https://github.com/Heet115) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/heet-viradiya) &nbsp;·&nbsp; [hpviradiya05@gmail.com](mailto:hpviradiya05@gmail.com) &nbsp;·&nbsp; +91 6355410801
+**Ahmedabad, India** &nbsp;·&nbsp; [heet-viradiya.vercel.app](https://heet-viradiya.vercel.app) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/heet-viradiya) &nbsp;·&nbsp; [hpviradiya05@gmail.com](mailto:hpviradiya05@gmail.com) &nbsp;·&nbsp; +91 6355410801
 
 </div>
 
